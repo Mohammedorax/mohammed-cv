@@ -3,91 +3,110 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>محمد العمراني — السيرة الذاتية</title>
-
-  <!-- ملف التنسيق وملف الجافاسكربت -->
+  <meta name="description" content="الموقع الشخصي لمحمد العمراني، طالب تقنية معلومات ومهتم بتطوير الويب.">
+  <title>محمد العمراني — موقعي الشخصي</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <div class="page">
-
-    <!-- الرأس: الاسم والتخصص وبيانات التواصل -->
-    <header class="hero">
+    <header class="hero" id="home">
       <div class="who">
-        <div class="avatar" aria-hidden="true">م ع</div>
+        <img class="avatar" src="profile.svg" alt="رسم رمزي لصورة محمد العمراني" width="96" height="96">
         <div>
+          <p class="eyebrow">موقعي الشخصي</p>
           <h1>محمد العمراني</h1>
-          <p class="role">طالب تقنية معلومات - جامعة العرب - المكلا</p>
+          <p class="role">طالب تقنية معلومات — جامعة العرب، المكلا</p>
           <p class="contact">
-            <a href="mailto:name@example.com">orax2004@gmail.com</a>
+            <a href="mailto:orax2004@gmail.com">orax2004@gmail.com</a>
             <span aria-hidden="true">·</span>
-            <a href="tel:+966500000000" dir="ltr">+967781495874</a>
+            <a href="tel:+967781495874" dir="ltr">+967 781 495 874</a>
           </p>
         </div>
       </div>
-
-      <!-- زران: تبديل الوضع الليلي والطباعة -->
-      <div class="actions">
-        <button id="theme-toggle" class="btn btn--ghost" type="button" aria-pressed="false">الوضع الليلي</button>
-        <button id="print-button" class="btn" type="button">طباعة السيرة</button>
+      <div class="actions" aria-label="إعدادات العرض">
+        <button id="theme-toggle" class="btn btn--ghost theme-toggle" type="button" aria-label="تفعيل الوضع الليلي" title="تفعيل الوضع الليلي" aria-pressed="false">
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.6A8.5 8.5 0 0 1 8.4 3.8 8.5 8.5 0 1 0 20.2 15.6Z"/></svg>
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+        <button id="print-button" class="btn" type="button">طباعة الصفحة</button>
       </div>
     </header>
 
+    <nav class="site-nav" aria-label="التنقل الرئيسي">
+      <a href="#home">الرئيسية</a>
+      <a href="#about">نبذة عني</a>
+      <a href="#education">التعليم</a>
+      <a href="#skills">المهارات</a>
+      <a href="#hobbies">الهوايات</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+
     <div class="layout">
-
-      <!-- العمود الأيمن: المحتوى الرئيسي -->
       <main>
-        <section>
-          <h2>نبذة</h2>
-          <p>طالب تقنية معلومات مهتم ببناء واجهات الويب.</p>
+        <section id="about">
+          <p class="eyebrow">أهلًا وسهلًا</p>
+          <h2>مرحبًا بكم في موقعي</h2>
+          <p>أنا محمد، طالب تقنية معلومات مهتم بتطوير الويب وبناء واجهات سهلة الاستخدام. أتعلم باستمرار وأحب تحويل الأفكار إلى مشاريع عملية.</p>
+          <div class="note"><span>اهتمامي الحالي</span> تطوير مهاراتي في HTML وCSS وJavaScript.</div>
         </section>
 
-        <section>
-          <h2>التعليم</h2>
-          <div class="item">
-            <h3>بكالوريوس تقنية المعلومات</h3>
-            <p>جامعة العرب · 2023 — الآن</p>
+        <section id="education">
+          <h2>الخلفية التعليمية</h2>
+          <div class="table-wrap" tabindex="0" aria-label="جدول المؤهلات التعليمية">
+            <table>
+              <caption>المؤهلات والدراسة</caption>
+              <thead><tr><th scope="col">المؤهل</th><th scope="col">المؤسسة التعليمية</th><th scope="col">الفترة</th><th scope="col">الحالة</th></tr></thead>
+              <tbody>
+                <tr><td>بكالوريوس تقنية المعلومات</td><td>جامعة العرب — المكلا</td><td>2023 – الآن</td><td>مستمر</td></tr>
+                <tr><td>دورة تدريبية في الأنظمة المحاسبية</td><td>يمن سوفت</td><td>2024</td><td>مكتملة</td></tr>
+                <tr><td>تطوير تطبيقات الجوال باستخدام Flutter</td><td>معهد جامعة الأحقاف</td><td>2025</td><td>مكتملة</td></tr>
+              </tbody>
+            </table>
           </div>
         </section>
 
-        <section>
-          <h2>المشاريع</h2>
-          <div class="item">
-            <h3>موقع السيرة الذاتية</h3>
-            <p>صفحة متجاوبة بوضع ليلي وزر طباعة، مبنية بـ HTML وCSS وJavaScript فقط.</p>
-          </div>
-          <div class="item">
-            <h3>لوحة المهام</h3>
-            <p>إضافة المهام وتصفيتها وحفظها في المتصفح عبر التخزين المحلي.</p>
-          </div>
+        <section id="projects">
+          <h2>مشاريعي</h2>
+          <div class="item"><h3>موقع السيرة الذاتية</h3><p>صفحة شخصية متجاوبة تستخدم HTML وCSS وJavaScript.</p></div>
+          <div class="item"><h3>لوحة المهام</h3><p>تطبيق بسيط لإضافة المهام وتصفيتها وحفظها في المتصفح.</p></div>
+        </section>
+
+        <section id="contact">
+          <h2>تواصل معي</h2>
+          <p class="section-intro">يسعدني استقبال رسالتك عبر النموذج أو البريد الإلكتروني.</p>
+          <form class="contact-form" action="mailto:orax2004@gmail.com" method="post" enctype="text/plain">
+            <div class="form-field"><label for="full-name">الاسم الكامل</label><input id="full-name" name="name" type="text" autocomplete="name" required></div>
+            <div class="form-field"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+            <div class="form-field form-field--wide"><label for="subject">الموضوع</label><input id="subject" name="subject" type="text" required></div>
+            <div class="form-field form-field--wide"><label for="message">الرسالة</label><textarea id="message" name="message" rows="5" required></textarea></div>
+            <button class="btn form-field--wide" type="submit">إرسال الرسالة</button>
+          </form>
+          <p class="form-hint">يتطلب الإرسال إعداد تطبيق بريد إلكتروني على جهازك.</p>
         </section>
       </main>
 
-      <!-- العمود الأيسر: معلومات جانبية -->
       <aside>
-        <section>
+        <section id="skills">
           <h2>المهارات</h2>
-          <ul class="tags">
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Flutter</li>
-            <li>SQL Server</li>
-            <li>AI Editor</li>
-          </ul>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Flutter</li><li>SQL Server</li><li>حل المشكلات</li></ul>
         </section>
-
-        <section>
+        <section id="hobbies">
+          <h2>الهوايات والاهتمامات</h2>
+          <ol class="plain"><li>تطوير مواقع الويب</li><li>تعلم التقنيات الجديدة</li><li>البرمجة وبناء المشاريع</li></ol>
+        </section>
+        <section id="languages">
           <h2>اللغات</h2>
-          <ul class="plain">
-            <li>العربية <span>اللغة الأم</span></li>
-            <li>الإنجليزية <span>"لا بأس :)"</span></li>
-          </ul>
+          <ul class="plain"><li>العربية <span>اللغة الأم</span></li><li>الإنجليزية <span>مستوى متوسط</span></li></ul>
+        </section>
+        <section class="heading-demo" aria-labelledby="heading-levels">
+          <h2 id="heading-levels">مستويات العناوين في HTML</h2>
+          <p>من أمثلة عناصر العناوين:</p><h3>عنوان فرعي</h3><h4>عنوان من المستوى الرابع</h4><h5>عنوان من المستوى الخامس</h5><h6>عنوان من المستوى السادس</h6>
         </section>
       </aside>
-
     </div>
+    <footer><p>© 2026 محمد العمراني — صُمم باستخدام HTML وCSS</p></footer>
   </div>
 </body>
 </html>
+

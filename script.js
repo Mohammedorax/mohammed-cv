@@ -13,7 +13,9 @@ if (!theme) {
 function applyTheme(value) {
   root.dataset.theme = value;          // يضيف data-theme="dark" على <html>
   const isDark = value === "dark";
-  themeButton.textContent = isDark ? "الوضع النهاري" : "الوضع الليلي";
+  const actionLabel = isDark ? "تفعيل الوضع النهاري" : "تفعيل الوضع الليلي";
+  themeButton.setAttribute("aria-label", actionLabel);
+  themeButton.title = actionLabel;
   themeButton.setAttribute("aria-pressed", String(isDark));
 }
 
@@ -30,3 +32,4 @@ themeButton.addEventListener("click", function () {
 printButton.addEventListener("click", function () {
   window.print();
 });
+
